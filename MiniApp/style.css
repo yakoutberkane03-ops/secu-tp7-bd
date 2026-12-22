@@ -1,0 +1,114 @@
+/* ===== Général ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    width: 652px;
+    margin: 20px auto;
+    font-family: "Open Sans", "Segoe UI", Arial, sans-serif;
+    font-size: 13px;
+    color: #000;
+}
+
+/* Bloc blanc au-dessus du tableau (le texte "Result:" est masqué) */
+h1 {
+    height: 45px;
+    border: 1px solid #ddd;
+    border-bottom: none;
+    color: transparent;
+    font-size: 13px;
+}
+
+/* ===== Tableau ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #ddd;
+}
+
+th,
+td {
+    border: 1px solid #ddd;
+    height: 32px;
+    padding: 0 8px;
+}
+
+th {
+    background-color: #007bb8;
+    color: #fff;
+    text-align: center;
+}
+
+th.col_number {
+    width: 72px;
+}
+
+td {
+    text-align: left;
+}
+
+/* Colonnes N° et Points centrées */
+td:first-child,
+td:last-child {
+    text-align: center;
+}
+
+/* ===== Résumé ===== */
+.summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 33px;
+    margin-top: 2px;
+    padding: 0 27px 0 9px;
+    background-color: #efefef;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+/* ===== Boutons ===== */
+.actions {
+    border: 1px solid #ddd;
+    border-top: none;
+    padding: 11px 1px 11px 0;
+}
+
+.controls {
+    display: flex;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 0 5px;
+    line-height: 27px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+.btn_console {
+    background-color: #b8890b;
+}
+
+.btn_delete {
+    background-color: #ff0000;
+}
+
+.btn_edit {
+    background-color: #000;
+    font-weight: normal;
+}
+
+.btn_add {
+    background-color: #0db40d;
+}
